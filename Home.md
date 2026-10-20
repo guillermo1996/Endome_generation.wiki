@@ -39,11 +39,11 @@ The wiki is organized in three parts, which follow the order in which the pipeli
 
 **Running the pipeline**
 
-- [Installation](01-Execution/01-Installation): requirements of the pipeline, how to install it, the software environment of each tool, and what is downloaded the first time it runs.
-- [Inputs](Inputs): files that the pipeline needs and their format.
-- [Configuration](02-Configuration): configuration files, parameters that define an ENDome, the preset system used to set and compare the settings of each tool, and how the output folders are named after those settings.
-- [Running the pipeline](03-Running-the-pipeline): commands to launch a run, execution profiles, the time, memory and disk that each step needs, and how to start from an intermediate step, such as an existing transcriptome.
-- [Running on Verily Workbench](04-Running-on-Verily-Workbench): a walkthrough of a complete run on Verily Workbench with the single-cell data of the ASAP CRN Cloud.
+- [Installation](1.1-Installation): requirements of the pipeline, how to install it, the software environment of each tool, and what is downloaded the first time it runs.
+- [Inputs](1.2-Inputs): files that the pipeline needs and their format.
+- [Configuration](1.3-Configuration): configuration files, parameters that define an ENDome, the preset system used to set and compare the settings of each tool, and how the output folders are named after those settings.
+- [Running the pipeline](Running-the-pipeline): commands to launch a run, execution profiles, the time, memory and disk that each step needs, and how to start from an intermediate step, such as an existing transcriptome.
+- [Running on Verily Workbench](Running-on-Verily-Workbench): a walkthrough of a complete run on Verily Workbench with the single-cell data of the ASAP CRN Cloud.
 
 **How it works**
 

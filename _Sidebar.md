@@ -2,9 +2,9 @@
 
 **Running the pipeline**
 
-- [Installation](Installation)
-- [Inputs](Inputs)
-- [Configuration](Configuration)
+- [Installation](1.1-Installation)
+- [Inputs](1.2-Inputs)
+- [Configuration](1.3-Configuration)
 - [Running the pipeline](Running-the-pipeline)
 - [Running on Verily Workbench](Running-on-Verily-Workbench)
 
