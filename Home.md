@@ -1,6 +1,6 @@
 This is the documentation of the **ENDome generation** pipeline, a Snakemake workflow that builds both 3' and 5' end-tagged transcriptomes (**ENDomes**) from long-read RNAseq data. The pipeline also quantifies end-tagged single-cell or single-nucleus RNAseq data, and tests for differential usage of transcript ends between conditions and cell types.
 
-> **Status:** the pipeline is in active development.
+Pipeline is in active development.
 
 ## What is an ENDome?
 
