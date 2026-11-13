@@ -23,8 +23,8 @@ The pipeline is divided in two modules:
 
 | Step | What it does | Main tools |
 |---|---|---|
-| [01 Alignment](2.1-Alignment) | Aligns the long reads to the genome and sorts the alignments. | minimap2, samtools |
-| [02 Transcriptome assembly](2.2-Transcriptome-assembly) | Assembles each sample, then merges all the samples of a group into one transcriptome. Optionally, validates it against [Isopedia](https://github.com/zhengxinchang/isopedia). | StringTie, isomatch, gffcompare, Isopedia |
+| [01 Alignment](2.1-Alignment) | Aligns the long reads to the genome and sorts the alignments. PacBio reads are first processed into full-length reads. | minimap2, samtools; lima, isoseq, pbmm2 |
+| [02 Transcriptome assembly](2.2-Transcriptome-assembly) | Assembles each sample, then merges all the samples of a group into one transcriptome. Optionally, validates it against [Isopedia](https://github.com/zhengxinchang/isopedia). | StringTie, isomatch, gffcompare, isoseq collapse, pigeon, Isopedia |
 | [03 Artifact removal](2.3-Artifact-removal) | Classifies every transcript against the reference and removes likely artifacts. | pigeon |
 | [04 ORF identification](2.4-ORF-identification) | Predicts the ORF, protein, UTRs and NMD sensitivity of each transcript, and selects the transcripts that enter the ENDome. | ORFannotate |
 | [05 Truncation](2.5-Truncation) | Truncates the transcripts to a window at their 5′ or 3′ end, defines the bins, builds the ENDome database and scores the bins. | txendcutr, MMseqs2, DuckDB, kallisto |
